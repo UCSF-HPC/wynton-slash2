@@ -38,7 +38,7 @@ msg-id34	d
 msg-id36	adu
 msg-id36	au
 msg-id37	ad
-msg-id38	adE
+msg-id38	dE
 msg-id39	d
 msg-id3	adu
 msg-id3	au
@@ -232,7 +232,7 @@ qb3-id115	au
 qb3-id11	d
 qb3-id120	d
 qb3-id121	d
-qb3-id122	d
+qb3-id122	ad
 qb3-id123	ad
 qb3-id124	dE
 qb3-id125	ad
@@ -242,7 +242,7 @@ qb3-id128	ad
 qb3-id129	d
 qb3-id12	adE
 qb3-id130	ad
-qb3-id131	ad
+qb3-id131	d
 qb3-id132	ad
 qb3-id133	ad
 qb3-id134	d
@@ -274,7 +274,7 @@ qb3-id150	d
 qb3-id151	d
 qb3-id152	adu
 qb3-id152	au
-qb3-id153	ad
+qb3-id153	d
 qb3-id154	d
 qb3-id155	d
 qb3-id156	ad
@@ -290,7 +290,7 @@ qb3-id162	au
 qb3-id163	adu
 qb3-id163	au
 qb3-id164	ad
-qb3-id165	ad
+qb3-id165	d
 qb3-id166	ad
 qb3-id167	adu
 qb3-id167	au
@@ -469,7 +469,7 @@ qb3-id281	d
 qb3-id282	d
 qb3-id283	ad
 qb3-id284	d
-qb3-id285	ad
+qb3-id285	d
 qb3-id286	d
 qb3-id287	d
 qb3-id288	d
@@ -492,7 +492,7 @@ qb3-id300	d
 qb3-id301	aduE
 qb3-id301	au
 qb3-id302	ad
-qb3-id303	ad
+qb3-id303	d
 qb3-id304	d
 qb3-id305	d
 qb3-id306	dE
