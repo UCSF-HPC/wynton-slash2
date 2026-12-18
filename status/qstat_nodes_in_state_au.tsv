@@ -44,6 +44,7 @@ msg-id39	d
 msg-id3	adu
 msg-id3	au
 msg-id40	d
+msg-id40	E
 msg-id4	adu
 msg-id4	au
 msg-id5	d
@@ -236,7 +237,7 @@ qb3-id121	d
 qb3-id122	d
 qb3-id122	E
 qb3-id123	d
-qb3-id124	dE
+qb3-id124	adE
 qb3-id125	d
 qb3-id126	d
 qb3-id127	d
